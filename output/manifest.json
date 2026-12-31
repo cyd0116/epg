@@ -1,0 +1,481 @@
+{
+  "canonical_counts": {
+    "120 大湾区卫视（海外版）": 1,
+    "23 CCTVNews": 1,
+    "236 海峡卫视": 1,
+    "24 CCTV娱乐": 1,
+    "324 蒙语卫视": 1,
+    "325 藏语卫视": 1,
+    "335 央视台球": 1,
+    "336 央视文化精品": 1,
+    "57 厦门卫视": 1,
+    "72 兵团卫视": 1,
+    "74 农林卫视": 1,
+    "75 大湾区卫视": 1,
+    "76 延边卫视": 1,
+    "77 康巴卫视": 1,
+    "78 安多卫视": 1,
+    "79 香港卫视": 1,
+    "CCTV-1": 1,
+    "CCTV-10": 1,
+    "CCTV-11": 1,
+    "CCTV-12": 1,
+    "CCTV-13": 1,
+    "CCTV-14": 1,
+    "CCTV-15": 1,
+    "CCTV-16": 1,
+    "CCTV-17": 1,
+    "CCTV-2": 1,
+    "CCTV-3": 1,
+    "CCTV-4": 3,
+    "CCTV-4K 超高清": 1,
+    "CCTV-5": 1,
+    "CCTV-5+": 1,
+    "CCTV-6": 1,
+    "CCTV-7": 1,
+    "CCTV-8": 1,
+    "CCTV-8K 超高清": 1,
+    "CCTV-9": 1,
+    "三沙卫视": 1,
+    "上海东方卫视": 1,
+    "云南卫视": 1,
+    "内蒙古卫视": 1,
+    "凤凰中文": 1,
+    "凤凰资讯": 1,
+    "凤凰香港": 1,
+    "北京卫视": 1,
+    "北京纪实科教": 1,
+    "吉林卫视": 1,
+    "四川卫视": 1,
+    "天津卫视": 1,
+    "宁夏卫视": 1,
+    "安徽卫视": 1,
+    "山东卫视": 1,
+    "山西卫视": 1,
+    "广东卫视": 1,
+    "广西卫视": 1,
+    "新疆卫视": 1,
+    "江苏卫视": 1,
+    "江西卫视": 1,
+    "河北卫视": 1,
+    "河南卫视": 1,
+    "浙江卫视": 1,
+    "海南卫视": 1,
+    "深圳卫视": 1,
+    "湖北卫视": 1,
+    "湖南卫视": 1,
+    "甘肃卫视": 1,
+    "福建卫视": 1,
+    "西藏卫视": 1,
+    "贵州卫视": 1,
+    "辽宁卫视": 1,
+    "重庆卫视": 1,
+    "金鹰纪实": 1,
+    "陕西卫视": 1,
+    "青海卫视": 1,
+    "黑龙江卫视": 1
+  },
+  "channel_count": 76,
+  "channels": [
+    {
+      "canonical": "120 大湾区卫视（海外版）",
+      "id": "120",
+      "name": "120 大湾区卫视（海外版）"
+    },
+    {
+      "canonical": "23 CCTVNews",
+      "id": "23",
+      "name": "23 CCTVNews"
+    },
+    {
+      "canonical": "236 海峡卫视",
+      "id": "236",
+      "name": "236 海峡卫视"
+    },
+    {
+      "canonical": "24 CCTV娱乐",
+      "id": "24",
+      "name": "24 CCTV娱乐"
+    },
+    {
+      "canonical": "324 蒙语卫视",
+      "id": "324",
+      "name": "324 蒙语卫视"
+    },
+    {
+      "canonical": "325 藏语卫视",
+      "id": "325",
+      "name": "325 藏语卫视"
+    },
+    {
+      "canonical": "335 央视台球",
+      "id": "335",
+      "name": "335 央视台球"
+    },
+    {
+      "canonical": "336 央视文化精品",
+      "id": "336",
+      "name": "336 央视文化精品"
+    },
+    {
+      "canonical": "57 厦门卫视",
+      "id": "57",
+      "name": "57 厦门卫视"
+    },
+    {
+      "canonical": "72 兵团卫视",
+      "id": "72",
+      "name": "72 兵团卫视"
+    },
+    {
+      "canonical": "74 农林卫视",
+      "id": "74",
+      "name": "74 农林卫视"
+    },
+    {
+      "canonical": "75 大湾区卫视",
+      "id": "75",
+      "name": "75 大湾区卫视"
+    },
+    {
+      "canonical": "76 延边卫视",
+      "id": "76",
+      "name": "76 延边卫视"
+    },
+    {
+      "canonical": "77 康巴卫视",
+      "id": "77",
+      "name": "77 康巴卫视"
+    },
+    {
+      "canonical": "78 安多卫视",
+      "id": "78",
+      "name": "78 安多卫视"
+    },
+    {
+      "canonical": "79 香港卫视",
+      "id": "79",
+      "name": "79 香港卫视"
+    },
+    {
+      "canonical": "CCTV-1",
+      "id": "1",
+      "name": "1 CCTV1"
+    },
+    {
+      "canonical": "CCTV-10",
+      "id": "11",
+      "name": "11 CCTV10"
+    },
+    {
+      "canonical": "CCTV-11",
+      "id": "12",
+      "name": "12 CCTV11"
+    },
+    {
+      "canonical": "CCTV-12",
+      "id": "13",
+      "name": "13 CCTV12"
+    },
+    {
+      "canonical": "CCTV-13",
+      "id": "14",
+      "name": "14 CCTV13"
+    },
+    {
+      "canonical": "CCTV-14",
+      "id": "15",
+      "name": "15 CCTV14"
+    },
+    {
+      "canonical": "CCTV-15",
+      "id": "16",
+      "name": "16 CCTV15"
+    },
+    {
+      "canonical": "CCTV-16",
+      "id": "17",
+      "name": "17 CCTV16"
+    },
+    {
+      "canonical": "CCTV-17",
+      "id": "18",
+      "name": "18 CCTV17"
+    },
+    {
+      "canonical": "CCTV-2",
+      "id": "2",
+      "name": "2 CCTV2"
+    },
+    {
+      "canonical": "CCTV-3",
+      "id": "3",
+      "name": "3 CCTV3"
+    },
+    {
+      "canonical": "CCTV-4",
+      "id": "21",
+      "name": "21 CCTV4欧洲"
+    },
+    {
+      "canonical": "CCTV-4",
+      "id": "22",
+      "name": "22 CCTV4美洲"
+    },
+    {
+      "canonical": "CCTV-4",
+      "id": "4",
+      "name": "4 CCTV4"
+    },
+    {
+      "canonical": "CCTV-4K 超高清",
+      "id": "19",
+      "name": "19 CCTV4K"
+    },
+    {
+      "canonical": "CCTV-5",
+      "id": "5",
+      "name": "5 CCTV5"
+    },
+    {
+      "canonical": "CCTV-5+",
+      "id": "6",
+      "name": "6 CCTV5+"
+    },
+    {
+      "canonical": "CCTV-6",
+      "id": "7",
+      "name": "7 CCTV6"
+    },
+    {
+      "canonical": "CCTV-7",
+      "id": "8",
+      "name": "8 CCTV7"
+    },
+    {
+      "canonical": "CCTV-8",
+      "id": "9",
+      "name": "9 CCTV8"
+    },
+    {
+      "canonical": "CCTV-8K 超高清",
+      "id": "20",
+      "name": "20 CCTV8K"
+    },
+    {
+      "canonical": "CCTV-9",
+      "id": "10",
+      "name": "10 CCTV9"
+    },
+    {
+      "canonical": "三沙卫视",
+      "id": "73",
+      "name": "73 三沙卫视"
+    },
+    {
+      "canonical": "上海东方卫视",
+      "id": "42",
+      "name": "42 东方卫视"
+    },
+    {
+      "canonical": "云南卫视",
+      "id": "55",
+      "name": "55 云南卫视"
+    },
+    {
+      "canonical": "内蒙古卫视",
+      "id": "56",
+      "name": "56 内蒙古卫视"
+    },
+    {
+      "canonical": "凤凰中文",
+      "id": "483",
+      "name": "483 凤凰中文"
+    },
+    {
+      "canonical": "凤凰资讯",
+      "id": "484",
+      "name": "484 凤凰资讯"
+    },
+    {
+      "canonical": "凤凰香港",
+      "id": "485",
+      "name": "485 凤凰香港"
+    },
+    {
+      "canonical": "北京卫视",
+      "id": "43",
+      "name": "43 北京卫视"
+    },
+    {
+      "canonical": "北京纪实科教",
+      "id": "116",
+      "name": "116 北京纪实科教"
+    },
+    {
+      "canonical": "吉林卫视",
+      "id": "58",
+      "name": "58 吉林卫视"
+    },
+    {
+      "canonical": "四川卫视",
+      "id": "46",
+      "name": "46 四川卫视"
+    },
+    {
+      "canonical": "天津卫视",
+      "id": "49",
+      "name": "49 天津卫视"
+    },
+    {
+      "canonical": "宁夏卫视",
+      "id": "59",
+      "name": "59 宁夏卫视"
+    },
+    {
+      "canonical": "安徽卫视",
+      "id": "48",
+      "name": "48 安徽卫视"
+    },
+    {
+      "canonical": "山东卫视",
+      "id": "47",
+      "name": "47 山东卫视"
+    },
+    {
+      "canonical": "山西卫视",
+      "id": "60",
+      "name": "60 山西卫视"
+    },
+    {
+      "canonical": "广东卫视",
+      "id": "45",
+      "name": "45 广东卫视"
+    },
+    {
+      "canonical": "广西卫视",
+      "id": "61",
+      "name": "61 广西卫视"
+    },
+    {
+      "canonical": "新疆卫视",
+      "id": "62",
+      "name": "62 新疆卫视"
+    },
+    {
+      "canonical": "江苏卫视",
+      "id": "41",
+      "name": "41 江苏卫视"
+    },
+    {
+      "canonical": "江西卫视",
+      "id": "63",
+      "name": "63 江西卫视"
+    },
+    {
+      "canonical": "河北卫视",
+      "id": "64",
+      "name": "64 河北卫视"
+    },
+    {
+      "canonical": "河南卫视",
+      "id": "65",
+      "name": "65 河南卫视"
+    },
+    {
+      "canonical": "浙江卫视",
+      "id": "40",
+      "name": "40 浙江卫视"
+    },
+    {
+      "canonical": "海南卫视",
+      "id": "66",
+      "name": "66 海南卫视"
+    },
+    {
+      "canonical": "深圳卫视",
+      "id": "44",
+      "name": "44 深圳卫视"
+    },
+    {
+      "canonical": "湖北卫视",
+      "id": "50",
+      "name": "50 湖北卫视"
+    },
+    {
+      "canonical": "湖南卫视",
+      "id": "39",
+      "name": "39 湖南卫视"
+    },
+    {
+      "canonical": "甘肃卫视",
+      "id": "67",
+      "name": "67 甘肃卫视"
+    },
+    {
+      "canonical": "福建卫视",
+      "id": "54",
+      "name": "54 东南卫视"
+    },
+    {
+      "canonical": "西藏卫视",
+      "id": "68",
+      "name": "68 西藏卫视"
+    },
+    {
+      "canonical": "贵州卫视",
+      "id": "69",
+      "name": "69 贵州卫视"
+    },
+    {
+      "canonical": "辽宁卫视",
+      "id": "51",
+      "name": "51 辽宁卫视"
+    },
+    {
+      "canonical": "重庆卫视",
+      "id": "52",
+      "name": "52 重庆卫视"
+    },
+    {
+      "canonical": "金鹰纪实",
+      "id": "148",
+      "name": "148 金鹰纪实"
+    },
+    {
+      "canonical": "陕西卫视",
+      "id": "70",
+      "name": "70 陕西卫视"
+    },
+    {
+      "canonical": "青海卫视",
+      "id": "71",
+      "name": "71 青海卫视"
+    },
+    {
+      "canonical": "黑龙江卫视",
+      "id": "53",
+      "name": "53 黑龙江卫视"
+    }
+  ],
+  "coverage_days": 7,
+  "coverage_first": "20261225000000 +0800",
+  "coverage_last": "20261231235959 +0800",
+  "files": [
+    "epg_cc7d.xml",
+    "epg_cc7d.xml.gz",
+    "manifest.json"
+  ],
+  "programme_count": 22334,
+  "sanitized_control_chars": 0,
+  "schema": 2,
+  "sha256_gz": "eca86c4087f736f633240131686d414613b604629cc812dcb7d779a2b5e9989f",
+  "sha256_xml": "c2d9bc3d538991f919db979ef4fea5c447e2bd26f7487c660d5edeb82fdc51a0",
+  "source_name": "kuke31-all-7d",
+  "source_url": "https://raw.githubusercontent.com/kuke31/xmlgz/main/all.xml.gz",
+  "timezone_offset_hours": 8,
+  "window_days": null,
+  "window_end": null,
+  "window_mode": "full_follow_source",
+  "window_start": null
+}
