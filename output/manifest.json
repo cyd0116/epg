@@ -459,18 +459,18 @@
     }
   ],
   "coverage_days": 7,
-  "coverage_first": "20261225000000 +0800",
-  "coverage_last": "20261231235959 +0800",
+  "coverage_first": "20261226000000 +0800",
+  "coverage_last": "20270101235959 +0800",
   "files": [
     "epg_cc7d.xml",
     "epg_cc7d.xml.gz",
     "manifest.json"
   ],
-  "programme_count": 22335,
+  "programme_count": 22269,
   "sanitized_control_chars": 0,
   "schema": 2,
-  "sha256_gz": "a8128ad849b4ed0ee50ae0bed0b4d26b9280bb9d91de8ffb0e0221a162e630f7",
-  "sha256_xml": "10bb9789c6246a308baf34e2de19f9a08931583ec7cf75a85056a7326f604690",
+  "sha256_gz": "c9c9d5eddb767fd37a63f7b9b00ba8412eeeb9e935254f2b2556c2a371610cb4",
+  "sha256_xml": "1ddeacee5ba3068f4b86ab134887715affb850cc248407020dfcd751fb732900",
   "source_name": "kuke31-all-7d",
   "source_url": "https://raw.githubusercontent.com/kuke31/xmlgz/main/all.xml.gz",
   "timezone_offset_hours": 8,
