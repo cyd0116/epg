@@ -1,0 +1,27 @@
+{
+  "_说明": "按顺序取【第一个】下载且校验成功的 enabled 源，绝不合并多个源（避免混写）。3 个源均为 enabled，顺序即优先级：kuke31 → zsdc → baoer；只有前一个失败才试下一个。要换源：调整数组顺序或改 enabled；要改地址：直接改 url；要加源：复制一段。url 支持 http(s)://、file:// 与本地相对路径（方便本地调试）。可为单个源写 min_channels/min_programmes 覆盖 filters.json 的全局校验阈值（备用源规模不同时有用）。",
+  "merge_sources": false,
+  "sources": [
+    {
+      "name": "kuke31-all-7d",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/kuke31/xmlgz/main/all.xml.gz",
+      "timeout_seconds": 90,
+      "retry_count": 3
+    },
+    {
+      "name": "zsdc-t",
+      "enabled": true,
+      "url": "https://epg.zsdc.eu.org/t.xml.gz",
+      "timeout_seconds": 90,
+      "retry_count": 3
+    },
+    {
+      "name": "baoer-x",
+      "enabled": true,
+      "url": "https://baoer.org.cn/x.xml.gz",
+      "timeout_seconds": 90,
+      "retry_count": 3
+    }
+  ]
+}

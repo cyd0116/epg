@@ -1,0 +1,35 @@
+{
+  "_说明": "频道范围见 channel_include_patterns / channel_include_names 与 config/aliases.json 别名表；翡翠台已按要求删除，并在 exclude 中显式排除。window_days=0 表示完全跟随数据源、不裁时间（源给几天就取几天，默认 kuke31 all.xml.gz 为七天含当天）；只有改成 >0 才按北京时间窗口裁剪。",
+
+  "window_days": 0,
+  "timezone_offset_hours": 8,
+
+  "channel_include_patterns": [
+    "CCTV",
+    "央视",
+    "中央.{0,4}台",
+    "中央.{0,4}套",
+    "卫视"
+  ],
+
+  "channel_include_names": [
+    "北京纪实科教",
+    "金鹰纪实",
+    "凤凰中文",
+    "凤凰资讯",
+    "凤凰香港"
+  ],
+
+  "channel_exclude_patterns": [
+    "翡翠台|TVB.{0,6}翡翠|翡翠.{0,4}台"
+  ],
+  "channel_exclude_names": [
+    "翡翠台"
+  ],
+
+  "validation": {
+    "_说明": "低于阈值视为源异常，自动换下一个源；全部失败则保留上次有效输出。",
+    "min_channels": 20,
+    "min_programmes": 500
+  }
+}

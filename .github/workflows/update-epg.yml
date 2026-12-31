@@ -1,0 +1,65 @@
+name: 更新央卫七天EPG
+
+# 触发方式：
+#   schedule        —— 定时跟随上游更新（cron 用 UTC，见 README 的换算表）
+#   workflow_dispatch —— 仓库 Actions 页手动点一次
+#   push            —— 改了配置/脚本/本文件后立即重跑
+on:
+  # 3 源顺序 failover：kuke31 → zsdc → baoer。
+  # 主源 kuke31 README 实证 00:30 / 10:05 两更（文件头生成时间 10:01:18 +0800 与提交 00:23/10:02 吻合），
+  # 故保留 2 档严格对齐；另两源更新节奏无公开实证，加 2 档巡检让备用源更新 / 主源故障恢复
+  # 最多滞后约半天，不回到每小时轮询。cron 用 UTC，北京时间 = UTC+8：
+  #   00:45 CST -> 16:45 UTC(前一日) | 10:20 CST -> 02:20 UTC
+  #   16:20 CST -> 08:20 UTC        | 22:20 CST -> 14:20 UTC
+  schedule:
+    - cron: '45 16 * * *'
+    - cron: '20 2 * * *'
+    - cron: '20 8 * * *'
+    - cron: '20 14 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'config/**'
+      - 'scripts/**'
+      - '.github/workflows/update-epg.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg7d-update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Python（仅标准库，无需 pip install）
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 生成 7 天央卫 EPG
+        id: build
+        run: |
+          python3 scripts/build_epg.py \
+            --config config/sources.json \
+            --filters config/filters.json \
+            --out-dir output
+
+      - name: 仅在内容变化时提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output
+          if git diff --cached --quiet; then
+            echo "上游未变化，输出字节一致，跳过提交"
+          else
+            git commit -m "chore(epg): 更新央卫七天节目单 [skip ci]"
+            git push
+            echo "已提交新节目单"
+          fi
